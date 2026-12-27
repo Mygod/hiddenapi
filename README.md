@@ -10,8 +10,8 @@ Generation provenance:
 - generator commit: `275f4aea43867142f6f9057e605cfee172ea7f09`;
 - `dexdump`: Android SDK Build Tools 37.0.0;
 - input: 52 mounted `BOOTCLASSPATH` JARs;
-- output: 791,205 rows; and
-- SHA-256: `6a80b24841c71b571483b2f9aec55f13c2132644033961bacfba5fa1a515a77c`.
+- output: 791,628 rows; and
+- SHA-256: `019c8d7f8961870a416671965e38ea47f43a2bf53fe46fdb0ba381478a3957e6`.
 
 Each row contains a DEX field or method descriptor followed by the runtime
 labels encoded for that member. ART defines the [encoded values and domain
